@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aditya Sharma | Data Analyst</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #e2e8f0;
+}
+
+.card-title,
+.card-body h5 {
+  color: #ffffff;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.hero {
+  padding: 140px 20px 100px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.highlight {
+  color: #38bdf8;
+}
+
+.section-title {
+  font-weight: 600;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: #38bdf8;
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+}
+
+.card {
+  background-color: #1e293b;
+  border: none;
+  border-radius: 18px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+}
+
+.badge-skill {
+  background-color: #334155;
+  color: #cbd5e1;
+  margin-right: 6px;
+  margin-bottom: 6px;
+  padding: 6px 10px;
+  border-radius: 15px;
+  font-size: 0.75rem;
+}
+
+.nav-pills .nav-link {
+  background-color: #1e293b;
+  color: #e2e8f0;
+  margin-right: 10px;
+  border-radius: 25px;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+footer {
+  border-top: 1px solid #334155;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero text-center">
+  <h1>Hi, I'm <span class="highlight">Aditya Sharma</span></h1>
+  <p class="lead text-secondary mt-3">
+    Data Analyst building analytical systems, dashboards, and machine learning solutions.
+  </p>
+</section>
+
+<div class="container">
+
+  <!-- ABOUT -->
+  <section class="mb-5">
+    <h2 class="section-title">About</h2>
+    <p class="text-secondary">
+      B.Tech Computer Science graduate specializing in SQL, Python, Power BI, and machine learning.
+      Experienced in database design, churn analytics, dashboard development, and recommendation systems.
+      I focus on turning raw data into measurable business decisions.
+    </p>
+
+    <div class="mt-3">
+      <span class="badge-skill">Python</span>
+      <span class="badge-skill">SQL</span>
+      <span class="badge-skill">Power BI</span>
+      <span class="badge-skill">Machine Learning</span>
+      <span class="badge-skill">Data Modeling</span>
+      <span class="badge-skill">NLP</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="mb-5">
+    <h2 class="section-title">Projects</h2>
+
+    <ul class="nav nav-pills mb-4">
+      <li class="nav-item"><button class="nav-link active" onclick="filterProjects('all', this)">All</button></li>
+      <li class="nav-item"><button class="nav-link" onclick="filterProjects('python', this)">Python</button></li>
+      <li class="nav-item"><button class="nav-link" onclick="filterProjects('sql', this)">SQL</button></li>
+      <li class="nav-item"><button class="nav-link" onclick="filterProjects('powerbi', this)">Power BI</button></li>
+      <li class="nav-item"><button class="nav-link" onclick="filterProjects('ml', this)">ML</button></li>
+    </ul>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 project-card python">
+        <div class="card h-100">
+          <img src="graphs.jpg">
+          <div class="card-body">
+            <h5 class="fw-semibold">Exploratory Data Analysis</h5>
+            <p class="text-secondary small">
+              Statistical profiling, correlation analysis, and visualization using Pandas and Seaborn.
+            </p>
+            <a href="https://github.com/Adityanjr11/ExploratoryDataAnalysis" target="_blank" class="text-info">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 project-card python sql">
+        <div class="card h-100">
+          <img src="SaaS.jpg">
+          <div class="card-body">
+            <h5 class="fw-semibold">SaaS Churn Diagnosis</h5>
+            <p class="text-secondary small">
+              Revenue-risk segmentation using SQL analytics and behavioral modeling.
+            </p>
+            <a href="https://github.com/Adityanjr11/SaaS-Subscription-Churn" target="_blank" class="text-info">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 project-card sql">
+        <div class="card h-100">
+          <img src="hospi.png">
+          <div class="card-body">
+            <h5 class="fw-semibold">Hospital SQL Analytics</h5>
+            <p class="text-secondary small">
+              Normalized database design with advanced KPI analytics using CTEs & window functions.
+            </p>
+            <a href="https://github.com/Adityanjr11/Hospital_Management_SQL" target="_blank" class="text-info">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 project-card powerbi">
+        <div class="card h-100">
+          <img src="Snapshot 1.png">
+          <div class="card-body">
+            <h5 class="fw-semibold">Uber Analytics Dashboard</h5>
+            <p class="text-secondary small">
+              KPI tracking, geospatial demand heatmaps, and revenue performance monitoring.
+            </p>
+            <a href="https://github.com/Adityanjr11/Ridetrack-Uber-Dashboard" target="_blank" class="text-info">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4 project-card ml python">
+        <div class="card h-100">
+          <img src="recomm.jpg">
+          <div class="card-body">
+            <h5 class="fw-semibold">Movie Recommendation System</h5>
+            <p class="text-secondary small">
+              NLP-powered similarity engine using TF-IDF and cosine similarity.
+            </p>
+            <a href="https://github.com/Adityanjr11/movies-recommendation-system" target="_blank" class="text-info">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="mb-5">
+    <h2 class="section-title">Contact</h2>
+    <p>Email: adityanjr2002@gmail.com</p>
+    <p><a href="https://github.com/Adityanjr11" class="text-info">GitHub</a></p>
+    <p><a href="https://linkedin.com/in/adityasharmadev" class="text-info">LinkedIn</a></p>
+  </section>
+
+</div>
+
+<footer class="text-center py-4 text-secondary">
+  © 2026 Aditya Sharma
+</footer>
+
+<script>
+function filterProjects(category, btn) {
+  const projects = document.querySelectorAll('.project-card');
+  const links = document.querySelectorAll('.nav-link');
+
+  links.forEach(link => link.classList.remove('active'));
+  btn.classList.add('active');
+
+  projects.forEach(project => {
+    if (category === 'all') {
+      project.style.display = 'block';
+    } else {
+      project.style.display =
+        project.classList.contains(category) ? 'block' : 'none';
+    }
+  });
+}
+</script>
+
+</body>
+</html>
